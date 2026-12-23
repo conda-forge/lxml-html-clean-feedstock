@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: lxml-html-clean
-  version: "0.4.8"
+  version: "0.4.9"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/lxml_html_clean-${{ version }}.tar.gz
-  sha256: 41beec884c09cf87f7c9efbe9ab96e6a5d2155fab02d48ddc5f10624350209a1
+  sha256: 772de9c3cc2e6d4ae0e32268626f3021fa76851574bfcdd177cea652db5e780c
 
 build:
   number: 0
